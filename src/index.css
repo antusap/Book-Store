@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+header {
+  background-image: url("https://img.freepik.com/premium-photo/my-room_1197721-140424.jpg?semt=ais_hybrid&w=740&q=80");
+  /* height: 60vh; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#main {
+  height: 500px;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.44);
+}
+
+#auth {
+  background-image: url("https://img.freepik.com/premium-photo/my-room_1197721-140424.jpg?semt=ais_hybrid&w=740&q=80");
+  /* height: 60vh; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 80vh;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.44);
+}
